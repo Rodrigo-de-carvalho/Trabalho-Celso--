@@ -7,11 +7,11 @@ Sistema web que centraliza a gestão administrativa de profissionais de Psicolog
 
 ## Equipe
 
-- Caio de Souza Vitorino
-- Felipe Ferreira do Sacramento
-- Felipe Nascimento Caldas
-- Gabriel Coelho de Jesus Lopes
-- Rodrigo de Carvalho Costa
+- Pedro Gustavo
+- Rodrigo de Carvalho
+- Gabriel Oliveira
+- Victor Costa
+- Giovana Amaral
 
 ## Arquitetura
 
