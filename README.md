@@ -7,11 +7,11 @@ Sistema web que centraliza a gestão administrativa de profissionais de Psicolog
 
 ## Equipe
 
-- Pedro Gustavo
-- Rodrigo de Carvalho
-- Gabriel Oliveira
-- Victor Costa
-- Giovana Amaral
+- Gabriel Oliveira dos Santos
+- Giovana Amaral dos Santos
+- Pedro Gustavo Pereira Barbosa da Cruz
+- Rodrigo de Carvalho Costa
+- Victor Costa da Cruz
 
 ## Arquitetura
 
@@ -102,7 +102,7 @@ O sistema grava o momento exato da confirmação e, a partir daí, calcula a **t
 | Comando | Para que serve |
 |---|---|
 | `npm run dev` | Roda a API reiniciando sozinha ao salvar um arquivo |
-| `npm test` | Executa os 17 testes automatizados (não precisa do MySQL) |
+| `npm test` | Executa os 18 testes automatizados (não precisa do MySQL) |
 | `npm run typecheck` | Confere os tipos sem gerar arquivos |
 | `npm run build` | Compila o TypeScript para `dist/` |
 | `npm start` | Roda a versão compilada |
@@ -124,3 +124,4 @@ O sistema grava o momento exato da confirmação e, a partir daí, calcula a **t
 | [04 — Rotas da API](documentacao/04-API.md) | Endpoints, exemplos e códigos de status |
 | [05 — Testes](documentacao/05-TESTES.md) | Testes automatizados e roteiro de validação manual |
 | [06 — Manual do usuário](documentacao/06-MANUAL-DO-USUARIO.md) | Instalação passo a passo e uso de cada tela |
+| [07 — Relatório da equipe](documentacao/07-RELATORIO-DA-EQUIPE.md) | Função e atuação de cada integrante no projeto |

@@ -7,18 +7,18 @@
 | | |
 |---|---|
 | **Produto** | PsiGestor — Plataforma de Gestão para Profissionais de Psicologia |
-| **Turma** | *(preencher)* |
-| **Data** | *(preencher)* |
+| **Turma** | Análise e Desenvolvimento de Sistemas (ADS) |
+| **Data** | 16/10/2026 |
 
 **Integrantes:**
 
-- Pedro Gustavo
-- Rodrigo de Carvalho
-- Gabriel Oliveira
-- Victor Costa
-- Giovana Amaral
+- Gabriel Oliveira dos Santos
+- Giovana Amaral dos Santos
+- Pedro Gustavo Pereira Barbosa da Cruz
+- Rodrigo de Carvalho Costa
+- Victor Costa da Cruz
 
-> **Documentos complementares:** [Diagrama ER](02-DIAGRAMA-ER.md) · [Dicionário de Dados](03-DICIONARIO-DE-DADOS.md) · [Rotas da API](04-API.md) · [Testes](05-TESTES.md) · [Manual do Usuário](06-MANUAL-DO-USUARIO.md)
+> **Documentos complementares:** [Diagrama ER](02-DIAGRAMA-ER.md) · [Dicionário de Dados](03-DICIONARIO-DE-DADOS.md) · [Rotas da API](04-API.md) · [Testes](05-TESTES.md) · [Manual do Usuário](06-MANUAL-DO-USUARIO.md) · [Relatório da Equipe](07-RELATORIO-DA-EQUIPE.md)
 
 ---
 
@@ -119,7 +119,7 @@ O sistema não impõe um modelo de atendimento: ele organiza a camada **administ
 | RNF07 | Uso de variáveis de ambiente | Arquivo `.env` (fora do Git); a aplicação não sobe sem `JWT_SECRET` |
 | RNF08 | Tratamento de erros | Tratador global com 400/401/403/404/409/500; erro 500 não expõe detalhe técnico |
 | RNF09 | Código versionado | Git com histórico de commits |
-| RNF10 | Testes automatizados | 17 testes com o *test runner* nativo do Node |
+| RNF10 | Testes automatizados | 18 testes com o *test runner* nativo do Node |
 | RNF11 | Organização em camadas | `entity` / `repository` / `service` / `controller` / `middleware` / `error` / `config` |
 
 ---
@@ -251,7 +251,7 @@ requisição
 
 ## 9. Instalação e execução
 
-Ver **[Manual do Usuário](06-MANUAL-DO-USUARIO.md)** e o `README.md` na raiz do repositório.
+Ver **[Manual do Usuário](06-MANUAL-DO-USUARIO.md) · [Relatório da Equipe](07-RELATORIO-DA-EQUIPE.md)** e o `README.md` na raiz do repositório.
 
 Resumo:
 
